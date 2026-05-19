@@ -1,0 +1,6 @@
+# Resident data — do not commit
+*.csv
+
+# Local secrets
+.env
+.streamlit/secrets.toml
